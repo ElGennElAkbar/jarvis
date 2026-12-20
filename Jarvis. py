@@ -1,0 +1,5 @@
+# Jarvis - My Personal AI Assistant
+# Created by El Genn El Akbar
+
+print("Hello, I am Jarvis!")
+print("How can I help you today, El Genn El Akbar?")
